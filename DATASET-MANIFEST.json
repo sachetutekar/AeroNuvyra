@@ -1,0 +1,38 @@
+[
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/airports.json",
+    "bytes": 370999,
+    "sha256": "67d6890a297f0072a628a0bdee59dcc25ad369d8fe47ec33330679d7deafbd3d"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/bts.json",
+    "bytes": 42748,
+    "sha256": "622373f9d9228e4a99dc8056b8c17e13b872bf3e0dfb7a08e6c121e5afc1671d"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/dtw_snapshot.json",
+    "bytes": 10625,
+    "sha256": "1f5ac1cbd4a83cc42dc06376c6ac1d9a26e14c09637e39b68f07d6999c16cba4"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/faa_snapshot.json",
+    "bytes": 2406,
+    "sha256": "930d82b6bd198d897e6fa003c3f73feb79d83cbb673844c8417ad6b086a96462"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "data/weather_snapshot.json",
+    "bytes": 385,
+    "sha256": "d218fd48323ecbff0a09cb06dd68ea6df20bf7d072dff3755dcdab6c04223efa"
+  },
+  {
+    "archive": "Datasets-01.zip",
+    "original_path": "static/world.json",
+    "bytes": 153694,
+    "sha256": "35735691a8aa583690b34e67c027cea4258703f698d139fa983fe7e35f4f0f71"
+  }
+]
